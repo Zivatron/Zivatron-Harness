@@ -1,0 +1,39 @@
+{
+  "name": "zivatron-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zivatron Harness — Local-AI-First, multi-hardware AI agent workbench",
+  "license": "MIT",
+  "author": "Simon Samson",
+  "homepage": "https://github.com/Zivatron/Zivatron-Harness#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Zivatron/Zivatron-Harness.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Zivatron/Zivatron-Harness/issues"
+  },
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "vitest run",
+    "preflight": "npm --workspace=@zivatron/server run preflight",
+    "start": "npm --workspace=@zivatron/server run start",
+    "preview": "npm run build && npm --workspace=@zivatron/server run start",
+    "dev:server": "npm --workspace=@zivatron/server run dev",
+    "dev:web": "npm --workspace=@zivatron/web run dev"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  }
+}

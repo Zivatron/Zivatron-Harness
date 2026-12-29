@@ -1,0 +1,26 @@
+# Upstream reference harnesses (each has its own .git repository)
+references/
+
+# Node / TypeScript / Build outputs
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment & secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Local runtime state, SQLite databases, and model weights
+.harness/
+.zivatron-app/
+sidecars/
+*.db
+*.db-wal
+*.db-shm
+*.gguf
+*.bin
+
+# OS / Editor
+.DS_Store
+Thumbs.db
